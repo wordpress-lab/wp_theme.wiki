@@ -1,0 +1,2 @@
+for setting we will use add_options_page() . see [options](https://codex.wordpress.org/Function_Reference/add_options_page)
+for Appearance we will use add_theme_page() . see [theme](https://codex.wordpress.org/Function_Reference/add_theme_page)
