@@ -8,4 +8,4 @@ for Appearance we will use add_theme_page() . see [theme](https://codex.wordpres
          }
 
 
-Notes: Must create call back function for render something in page.
+Notes: Must create call back function for render something in page and function will define as argument in add_options_page() or add_theme_page().
