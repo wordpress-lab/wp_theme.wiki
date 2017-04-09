@@ -1,7 +1,7 @@
 to add new setting field in wp admin we need
                  
                       1. add_settings_field()
-                      2. register_setting() // 2nd parameter common for all field 
+                      2. register_setting() // 2nd parameter common for all field and will be use in get_option to return array/ get all field of form . 
                       3. add_action( 'admin_init', 'a_call_back_function' );
                       4. get_option()
                       5. add_settings_section() 
