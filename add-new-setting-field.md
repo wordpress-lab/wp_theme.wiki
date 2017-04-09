@@ -4,6 +4,7 @@ to add new setting field in wp admin we need
                       2. register_setting()
                       3. add_action( 'admin_init', 'a_call_back_function' );
                       4. get_option()
+                      5. add_settings_section() 
         
 example:
 
