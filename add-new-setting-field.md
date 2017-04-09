@@ -6,7 +6,8 @@ to add new setting field in wp admin we need
                       4. get_option()
         
 example:
-      <?php
+
+<?php
 function wporg_settings_init()
 {
     // register a new setting for "reading" page
