@@ -8,9 +8,10 @@ to add new setting field in wp admin we need
 example:
 
    
-function wporg_settings_init()
-{
- 
+          <?php
+     function wporg_settings_init()
+    {
+    // register a new setting for "reading" page
     register_setting('reading', 'wporg_setting_name');
  
     // register a new section in the "reading" page
@@ -28,31 +29,31 @@ function wporg_settings_init()
         'wporg_settings_field_cb',
         'reading',
         'wporg_settings_section'
-    );
-}
+     );
+   }
  
-/**
- * register wporg_settings_init to the admin_init action hook
- */
-add_action('admin_init', 'wporg_settings_init');
+    /**
+    * register wporg_settings_init to the admin_init action hook
+    */
+    add_action('admin_init', 'wporg_settings_init');
  
-/**
- * callback functions
- */
+    /**
+    * callback functions
+    */
  
-// section content cb
-function wporg_settings_section_cb()
-{
+    // section content cb
+    function wporg_settings_section_cb()
+     {
     echo '<p>WPOrg Section Introduction.</p>';
-}
+     }
  
-// field content cb
-function wporg_settings_field_cb()
-{
+       // field content cb
+      function wporg_settings_field_cb()
+      {
     // get the value of the setting we've registered with register_setting()
     $setting = get_option('wporg_setting_name');
     // output the field
     ?>
     <input type="text" name="wporg_setting_name" value="<?= isset($setting) ? esc_attr($setting) : ''; ?>">
     <?php
-}
+      }
