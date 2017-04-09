@@ -6,3 +6,6 @@ for Appearance we will use add_theme_page() . see [theme](https://codex.wordpres
       function my_plugin_menu() {
 	add_theme_page('My Plugin Theme', 'My Plugin', 'edit_theme_options', 'my-unique-identifier', 'my_plugin_function');
          }
+
+
+Notes: Must create call back function for render something in page.
