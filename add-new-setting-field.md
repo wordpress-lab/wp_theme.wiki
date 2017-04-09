@@ -7,10 +7,10 @@ to add new setting field in wp admin we need
         
 example:
 
-<?php
+   
 function wporg_settings_init()
 {
-    // register a new setting for "reading" page
+ 
     register_setting('reading', 'wporg_setting_name');
  
     // register a new section in the "reading" page
